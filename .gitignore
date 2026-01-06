@@ -1,0 +1,9 @@
+# 排除大文件和环境
+.idea/
+__pycache__/
+venv/
+dataset/
+results/
+
+# 排除 Python 编译文件
+*.pyc
